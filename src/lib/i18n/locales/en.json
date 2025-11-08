@@ -1,0 +1,88 @@
+{
+  "app": {
+    "title": "My To-Do",
+    "description": "Organize your tasks with a powerful calendar"
+  },
+  "actions": {
+    "login": "Sign in with Google",
+    "logout": "Sign out",
+    "newTask": "New task",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "cancel": "Cancel",
+    "markDone": "Mark as done",
+    "markTodo": "Mark as todo"
+  },
+  "navigation": {
+    "calendar": "Calendar",
+    "tasks": "Tasks",
+    "settings": "Settings",
+    "today": "Today",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "calendar": {
+    "day": "Day",
+    "week": "Week",
+    "month": "Month",
+    "allDay": "All day",
+    "noTasks": "No tasks for this range",
+    "quickAdd": "Quick add task"
+  },
+  "tasks": {
+    "title": "Tasks",
+    "filters": "Filters",
+    "status": "Status",
+    "priority": "Priority",
+    "tags": "Tags",
+    "clear": "Clear filters",
+    "loading": "Loading tasks...",
+    "empty": "No tasks found"
+  },
+  "task": {
+    "title": "Title",
+    "description": "Description",
+    "startAt": "Start",
+    "endAt": "End",
+    "timezone": "Timezone",
+    "allDay": "All day",
+    "priority": "Priority",
+    "status": "Status",
+    "tags": "Tags",
+    "recurrence": "Recurrence",
+    "tagsPlaceholder": "work, personal",
+    "statusOptions": {
+      "todo": "To do",
+      "done": "Done"
+    },
+    "priorityOptions": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "timezone": "Timezone",
+    "workHours": "Work hours",
+    "theme": "Theme",
+    "language": "Language",
+    "start": "Start",
+    "end": "End",
+    "dark": "Dark",
+    "light": "Light",
+    "saved": "Preferences saved",
+    "error": "Unable to save preferences"
+  },
+  "status": {
+    "todo": "To do",
+    "done": "Done"
+  },
+  "priority": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High"
+  }
+}
